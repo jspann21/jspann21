@@ -159,7 +159,7 @@ A compact Windows widget showing remaining weekly Codex capacity and upcoming re
 Multiple Gmail accounts in one Windows app, with separate sign-ins and adjustable memory use.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/lenovo-quick-settings">Lenovo Quick Settings</a></strong><!-- repo-stats:jspann21/lenovo-quick-settings:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--lenovo-quick-settings.svg?v=d00cd955ce24" width="71" height="16" align="absmiddle" alt="1 stars, 16 GitHub release asset downloads" title="1 stars, 16 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/lenovo-quick-settings:end --><br>
+<p><strong><a href="https://github.com/jspann21/lenovo-quick-settings">Lenovo Quick Settings</a></strong><!-- repo-stats:jspann21/lenovo-quick-settings:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--lenovo-quick-settings.svg?v=5f8c71e0090d" width="71" height="16" align="absmiddle" alt="1 stars, 18 GitHub release asset downloads" title="1 stars, 18 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/lenovo-quick-settings:end --><br>
 Quick access to power, charging, and presence settings on the Lenovo Slim 7 14ILL10.</p>
 </td>
 </tr>
