@@ -88,7 +88,7 @@ Paste writing containing Bible references and get the referenced verse text back
 An Android book wish list that saves shared store links, compares prices, and tracks price changes.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/LuminaLibrary">Lumina Library</a></strong><!-- repo-stats:jspann21/LuminaLibrary:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--LuminaLibrary.svg?v=460b9fc5771d" width="34" height="16" align="absmiddle" alt="29 GitHub release asset downloads" title="29 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/LuminaLibrary:end --><br>
+<p><strong><a href="https://github.com/jspann21/LuminaLibrary">Lumina Library</a></strong><!-- repo-stats:jspann21/LuminaLibrary:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--LuminaLibrary.svg?v=feb0914cc679" width="34" height="16" align="absmiddle" alt="32 GitHub release asset downloads" title="32 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/LuminaLibrary:end --><br>
 Organize and search local PDF and EPUB collections with cover browsing, metadata lookup, and tags.</p>
 </td>
 </tr>
@@ -148,7 +148,7 @@ My Rockbox fork focused on reliability, performance, storage compatibility, and 
 A Windows shell for ChatGPT with always-on-top controls, persistent sessions, and download management.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/codex-bar">CodexBar</a></strong><!-- repo-stats:jspann21/codex-bar:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--codex-bar.svg?v=e26313c91af1" width="108" height="16" align="absmiddle" alt="1 stars, 2 forks, 97 GitHub release asset downloads" title="1 stars, 2 forks, 97 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/codex-bar:end --><br>
+<p><strong><a href="https://github.com/jspann21/codex-bar">CodexBar</a></strong><!-- repo-stats:jspann21/codex-bar:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--codex-bar.svg?v=75bd1daea002" width="115" height="16" align="absmiddle" alt="1 stars, 2 forks, 100 GitHub release asset downloads" title="1 stars, 2 forks, 100 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/codex-bar:end --><br>
 A compact Windows widget showing remaining weekly Codex capacity and upcoming resets.</p>
 </td>
 </tr>
