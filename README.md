@@ -62,7 +62,7 @@ An experimental Greek toolkit combining vocabulary review, morphology exploratio
 Explore the Hebrew word שָׁנָה (“year”) through grammatical filters, statistics, and visualizations.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/spiritual-disciplines">Spiritual Disciplines</a></strong><!-- repo-stats:jspann21/spiritual-disciplines:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--spiritual-disciplines.svg?v=b678b70a76ca" width="27" height="16" align="absmiddle" alt="3 GitHub release asset downloads" title="3 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/spiritual-disciplines:end --><br>
+<p><strong><a href="https://github.com/jspann21/spiritual-disciplines">Spiritual Disciplines</a></strong><!-- repo-stats:jspann21/spiritual-disciplines:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--spiritual-disciplines.svg?v=c61b93067900" width="27" height="16" align="absmiddle" alt="6 GitHub release asset downloads" title="6 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/spiritual-disciplines:end --><br>
 An Android app for Bible reading, prayer requests, Scripture memory, journaling, and daily practice tracking.</p>
 </td>
 </tr>
@@ -84,7 +84,7 @@ Paste writing containing Bible references and get the referenced verse text back
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/Books-I-Dont-Need">Books I Don’t Need</a></strong><!-- repo-stats:jspann21/Books-I-Dont-Need:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--Books-I-Dont-Need.svg?v=0b4eb28a3eef" width="27" height="16" align="absmiddle" alt="4 GitHub release asset downloads" title="4 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/Books-I-Dont-Need:end --><br>
+<p><strong><a href="https://github.com/jspann21/Books-I-Dont-Need">Books I Don’t Need</a></strong><!-- repo-stats:jspann21/Books-I-Dont-Need:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--Books-I-Dont-Need.svg?v=7ceba87c8efa" width="27" height="16" align="absmiddle" alt="7 GitHub release asset downloads" title="7 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/Books-I-Dont-Need:end --><br>
 An Android book wish list that saves shared store links, compares prices, and tracks price changes.</p>
 </td>
 <td width="50%" valign="top">
@@ -95,7 +95,7 @@ Organize and search local PDF and EPUB collections with cover browsing, metadata
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/z3950_search_for_marc">Z39.50 MARC Search</a></strong><!-- repo-stats:jspann21/z3950_search_for_marc:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--z3950_search_for_marc.svg?v=5b14281f9c9b" width="71" height="16" align="absmiddle" alt="4 stars, 15 GitHub release asset downloads" title="4 stars, 15 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/z3950_search_for_marc:end --><br>
+<p><strong><a href="https://github.com/jspann21/z3950_search_for_marc">Z39.50 MARC Search</a></strong><!-- repo-stats:jspann21/z3950_search_for_marc:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--z3950_search_for_marc.svg?v=54be15a33fe0" width="71" height="16" align="absmiddle" alt="4 stars, 16 GitHub release asset downloads" title="4 stars, 16 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/z3950_search_for_marc:end --><br>
 Search multiple library catalogs, compare bibliographic records, and export MARC files.</p>
 </td>
 <td width="50%" valign="top">
@@ -106,7 +106,7 @@ Create, find, edit, and export MARC records through a desktop interface.</p>
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/simple_marc_viewer">MARC Record Viewer</a></strong><!-- repo-stats:jspann21/simple_marc_viewer:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--simple_marc_viewer.svg?v=17d39049df3c" width="64" height="16" align="absmiddle" alt="2 stars, 1 forks" title="2 stars, 1 forks"></picture><!-- repo-stats:jspann21/simple_marc_viewer:end --><br>
+<p><strong><a href="https://github.com/jspann21/simple_marc_viewer">MARC Record Viewer</a></strong><!-- repo-stats:jspann21/simple_marc_viewer:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--simple_marc_viewer.svg?v=686ee63c3275" width="64" height="16" align="absmiddle" alt="3 stars, 1 forks" title="3 stars, 1 forks"></picture><!-- repo-stats:jspann21/simple_marc_viewer:end --><br>
 Drag and drop MARC files to inspect their records in a readable desktop view.</p>
 </td>
 <td width="50%" valign="top">
@@ -125,7 +125,7 @@ Scan book barcodes and automatically process the appropriate check-in or non-loa
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/linnet">Linnet OS</a></strong><!-- repo-stats:jspann21/linnet:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--linnet.svg?v=a1b63f4e7577" width="78" height="16" align="absmiddle" alt="19 stars, 65 GitHub release asset downloads" title="19 stars, 65 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/linnet:end --><br>
+<p><strong><a href="https://github.com/jspann21/linnet">Linnet OS</a></strong><!-- repo-stats:jspann21/linnet:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--linnet.svg?v=6238642031c2" width="78" height="16" align="absmiddle" alt="19 stars, 68 GitHub release asset downloads" title="19 stars, 68 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/linnet:end --><br>
 Alternative iPod firmware with a Windows media manager, click-wheel menus, themes, games, and tools for preparing music, photos, and video.</p>
 </td>
 <td width="50%" valign="top">
