@@ -25,7 +25,7 @@ Read the SBL Greek New Testament in your browser, with word details and vocabula
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/BHSA_Reader">BHSA Reader</a></strong><!-- repo-stats:jspann21/BHSA_Reader:start --><!-- repo-stats:jspann21/BHSA_Reader:end --><br>
+<p><strong><a href="https://github.com/jspann21/BHSA_Reader">BHSA Reader</a></strong><!-- repo-stats:jspann21/BHSA_Reader:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--BHSA_Reader.svg?v=25bb399ffd80" width="27" height="16" align="absmiddle" alt="1 stars" title="1 stars"></picture><!-- repo-stats:jspann21/BHSA_Reader:end --><br>
 Web app for the Hebrew Bible, with glosses, grammatical information, and words bolded based on learned vocabulary.</p>
 </td>
 <td width="50%" valign="top">
@@ -88,7 +88,7 @@ Paste writing containing Bible references and get the referenced verse text back
 An Android book wish list that saves shared store links, compares prices, and tracks price changes.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/LuminaLibrary">Lumina Library</a></strong><!-- repo-stats:jspann21/LuminaLibrary:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--LuminaLibrary.svg?v=feb0914cc679" width="34" height="16" align="absmiddle" alt="32 GitHub release asset downloads" title="32 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/LuminaLibrary:end --><br>
+<p><strong><a href="https://github.com/jspann21/LuminaLibrary">Lumina Library</a></strong><!-- repo-stats:jspann21/LuminaLibrary:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--LuminaLibrary.svg?v=f515463a1a2a" width="34" height="16" align="absmiddle" alt="37 GitHub release asset downloads" title="37 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/LuminaLibrary:end --><br>
 Organize and search local PDF and EPUB collections with cover browsing, metadata lookup, and tags.</p>
 </td>
 </tr>
@@ -166,7 +166,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 
 <tr>
 <td width="50%" valign="top" colspan="2">
-<p><strong><a href="https://github.com/jspann21/second-keyboard">Second Keyboard</a></strong><!-- repo-stats:jspann21/second-keyboard:start --><!-- repo-stats:jspann21/second-keyboard:end --><br>
+<p><strong><a href="https://github.com/jspann21/second-keyboard">Second Keyboard</a></strong><!-- repo-stats:jspann21/second-keyboard:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--second-keyboard.svg?v=977a3b5d11ad" width="27" height="16" align="absmiddle" alt="1 GitHub release asset downloads" title="1 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/second-keyboard:end --><br>
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 </tr>
