@@ -110,7 +110,7 @@ Create, find, edit, and export MARC records through a desktop interface.</p>
 Drag and drop MARC files to inspect their records in a readable desktop view.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/checkin_window">OCLC WMS Book Check-In</a></strong><!-- repo-stats:jspann21/checkin_window:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--checkin_window.svg?v=bcbe06b7163a" width="27" height="16" align="absmiddle" alt="2 GitHub release asset downloads" title="2 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/checkin_window:end --><br>
+<p><strong><a href="https://github.com/jspann21/checkin_window">OCLC WMS Book Check-In</a></strong><!-- repo-stats:jspann21/checkin_window:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--checkin_window.svg?v=b678b70a76ca" width="27" height="16" align="absmiddle" alt="3 GitHub release asset downloads" title="3 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/checkin_window:end --><br>
 Scan book barcodes and automatically process the appropriate check-in or non-loan return in OCLC WMS.</p>
 </td>
 </tr>
@@ -144,7 +144,7 @@ My Rockbox fork focused on reliability, performance, storage compatibility, and 
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=f2b88e42e0fd" width="34" height="16" align="absmiddle" alt="43 GitHub release asset downloads" title="43 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
+<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=88334e12ad63" width="34" height="16" align="absmiddle" alt="44 GitHub release asset downloads" title="44 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
 A Windows shell for ChatGPT with always-on-top controls, persistent sessions, and download management.</p>
 </td>
 <td width="50%" valign="top">
