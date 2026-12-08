@@ -95,7 +95,7 @@ Organize and search local PDF and EPUB collections with cover browsing, metadata
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/z3950_search_for_marc">Z39.50 MARC Search</a></strong><!-- repo-stats:jspann21/z3950_search_for_marc:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--z3950_search_for_marc.svg?v=54be15a33fe0" width="71" height="16" align="absmiddle" alt="4 stars, 16 GitHub release asset downloads" title="4 stars, 16 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/z3950_search_for_marc:end --><br>
+<p><strong><a href="https://github.com/jspann21/z3950_search_for_marc">Z39.50 MARC Search</a></strong><!-- repo-stats:jspann21/z3950_search_for_marc:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--z3950_search_for_marc.svg?v=6b8f89045cb1" width="71" height="16" align="absmiddle" alt="4 stars, 18 GitHub release asset downloads" title="4 stars, 18 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/z3950_search_for_marc:end --><br>
 Search multiple library catalogs, compare bibliographic records, and export MARC files.</p>
 </td>
 <td width="50%" valign="top">
