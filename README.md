@@ -144,7 +144,7 @@ My Rockbox fork focused on reliability, performance, storage compatibility, and 
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=88334e12ad63" width="34" height="16" align="absmiddle" alt="44 GitHub release asset downloads" title="44 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
+<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=0e88069dd7b4" width="34" height="16" align="absmiddle" alt="46 GitHub release asset downloads" title="46 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
 A Windows shell for ChatGPT with always-on-top controls, persistent sessions, and download management.</p>
 </td>
 <td width="50%" valign="top">
@@ -155,7 +155,7 @@ A compact Windows widget showing remaining weekly Codex capacity and upcoming re
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/gmail-desktop">Gmail Desktop</a></strong><!-- repo-stats:jspann21/gmail-desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--gmail-desktop.svg?v=1ea860ae2ca5" width="34" height="16" align="absmiddle" alt="17 GitHub release asset downloads" title="17 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/gmail-desktop:end --><br>
+<p><strong><a href="https://github.com/jspann21/gmail-desktop">Gmail Desktop</a></strong><!-- repo-stats:jspann21/gmail-desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--gmail-desktop.svg?v=4509e4a1e941" width="34" height="16" align="absmiddle" alt="18 GitHub release asset downloads" title="18 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/gmail-desktop:end --><br>
 Multiple Gmail accounts in one Windows app, with separate sign-ins and adjustable memory use.</p>
 </td>
 <td width="50%" valign="top">
