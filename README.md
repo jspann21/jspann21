@@ -165,9 +165,13 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 </tr>
 
 <tr>
-<td width="50%" valign="top" colspan="2">
+<td width="50%" valign="top">
 <p><strong><a href="https://github.com/jspann21/second-keyboard">Second Keyboard</a></strong><!-- repo-stats:jspann21/second-keyboard:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--second-keyboard.svg?v=977a3b5d11ad" width="27" height="16" align="absmiddle" alt="1 GitHub release asset downloads" title="1 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/second-keyboard:end --><br>
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
+</td>
+<td width="50%" valign="top">
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
 
