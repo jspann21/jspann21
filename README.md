@@ -144,7 +144,7 @@ My Rockbox fork focused on reliability, performance, storage compatibility, and 
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=0e88069dd7b4" width="34" height="16" align="absmiddle" alt="46 GitHub release asset downloads" title="46 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
+<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=3b59d7462d9c" width="34" height="16" align="absmiddle" alt="47 GitHub release asset downloads" title="47 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
 A Windows shell for ChatGPT with always-on-top controls, persistent sessions, and download management.</p>
 </td>
 <td width="50%" valign="top">
@@ -155,7 +155,7 @@ A compact Windows widget showing remaining weekly Codex capacity and upcoming re
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/gmail-desktop">Gmail Desktop</a></strong><!-- repo-stats:jspann21/gmail-desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--gmail-desktop.svg?v=4509e4a1e941" width="34" height="16" align="absmiddle" alt="18 GitHub release asset downloads" title="18 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/gmail-desktop:end --><br>
+<p><strong><a href="https://github.com/jspann21/gmail-desktop">Gmail Desktop</a></strong><!-- repo-stats:jspann21/gmail-desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--gmail-desktop.svg?v=f004cb3b8cdb" width="34" height="16" align="absmiddle" alt="20 GitHub release asset downloads" title="20 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/gmail-desktop:end --><br>
 Multiple Gmail accounts in one Windows app, with separate sign-ins and adjustable memory use.</p>
 </td>
 <td width="50%" valign="top">
@@ -170,7 +170,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=46f7b4749b04" width="34" height="16" align="absmiddle" alt="45 GitHub release asset downloads" title="45 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
 Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
