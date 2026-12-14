@@ -144,7 +144,7 @@ My Rockbox fork focused on reliability, performance, storage compatibility, and 
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=87ecfa8bb3a8" width="34" height="16" align="absmiddle" alt="58 GitHub release asset downloads" title="58 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
+<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=a1cfcd70bdf8" width="34" height="16" align="absmiddle" alt="60 GitHub release asset downloads" title="60 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
 A Windows shell for ChatGPT with always-on-top controls, persistent sessions, and download management.</p>
 </td>
 <td width="50%" valign="top">
@@ -170,7 +170,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=c2e66f2cd820" width="34" height="16" align="absmiddle" alt="78 GitHub release asset downloads" title="78 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=824893017da0" width="34" height="16" align="absmiddle" alt="89 GitHub release asset downloads" title="89 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
 Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
@@ -185,7 +185,7 @@ Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsi
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/anki_excel_tool">Anki ↔ Excel Converter</a></strong><!-- repo-stats:jspann21/anki_excel_tool:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--anki_excel_tool.svg?v=6880a5e00388" width="27" height="16" align="absmiddle" alt="4 stars" title="4 stars"></picture><!-- repo-stats:jspann21/anki_excel_tool:end --><br>
+<p><strong><a href="https://github.com/jspann21/anki_excel_tool">Anki ↔ Excel Converter</a></strong><!-- repo-stats:jspann21/anki_excel_tool:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--anki_excel_tool.svg?v=82308b3f13e2" width="27" height="16" align="absmiddle" alt="5 stars" title="5 stars"></picture><!-- repo-stats:jspann21/anki_excel_tool:end --><br>
 Convert Anki text exports into Excel-friendly CSV files and back, entirely in your browser.</p>
 </td>
 <td width="50%" valign="top">
