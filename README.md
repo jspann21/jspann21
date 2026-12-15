@@ -144,7 +144,7 @@ My Rockbox fork focused on reliability, performance, storage compatibility, and 
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=a1cfcd70bdf8" width="34" height="16" align="absmiddle" alt="60 GitHub release asset downloads" title="60 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
+<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=5b644c438eb5" width="34" height="16" align="absmiddle" alt="61 GitHub release asset downloads" title="61 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
 A Windows shell for ChatGPT with always-on-top controls, persistent sessions, and download management.</p>
 </td>
 <td width="50%" valign="top">
@@ -170,7 +170,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=10f9dbcc8b29" width="41" height="16" align="absmiddle" alt="105 GitHub release asset downloads" title="105 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=e74ffab13710" width="41" height="16" align="absmiddle" alt="131 GitHub release asset downloads" title="131 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
 Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
