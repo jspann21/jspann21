@@ -110,7 +110,7 @@ Create, find, edit, and export MARC records through a desktop interface.</p>
 Drag and drop MARC files to inspect their records in a readable desktop view.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/checkin_window">OCLC WMS Book Check-In</a></strong><!-- repo-stats:jspann21/checkin_window:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--checkin_window.svg?v=b678b70a76ca" width="27" height="16" align="absmiddle" alt="3 GitHub release asset downloads" title="3 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/checkin_window:end --><br>
+<p><strong><a href="https://github.com/jspann21/checkin_window">OCLC WMS Book Check-In</a></strong><!-- repo-stats:jspann21/checkin_window:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--checkin_window.svg?v=0b4eb28a3eef" width="27" height="16" align="absmiddle" alt="4 GitHub release asset downloads" title="4 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/checkin_window:end --><br>
 Scan book barcodes and automatically process the appropriate check-in or non-loan return in OCLC WMS.</p>
 </td>
 </tr>
@@ -170,7 +170,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=ae55e15bc9aa" width="41" height="16" align="absmiddle" alt="248 GitHub release asset downloads" title="248 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=4b1f16d14aa0" width="41" height="16" align="absmiddle" alt="251 GitHub release asset downloads" title="251 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
 Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
