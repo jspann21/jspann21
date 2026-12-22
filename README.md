@@ -62,7 +62,7 @@ An experimental Greek toolkit combining vocabulary review, morphology exploratio
 Explore the Hebrew word שָׁנָה (“year”) through grammatical filters, statistics, and visualizations.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/spiritual-disciplines">Spiritual Disciplines</a></strong><!-- repo-stats:jspann21/spiritual-disciplines:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--spiritual-disciplines.svg?v=c61b93067900" width="27" height="16" align="absmiddle" alt="6 GitHub release asset downloads" title="6 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/spiritual-disciplines:end --><br>
+<p><strong><a href="https://github.com/jspann21/spiritual-disciplines">Spiritual Disciplines</a></strong><!-- repo-stats:jspann21/spiritual-disciplines:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--spiritual-disciplines.svg?v=7ceba87c8efa" width="27" height="16" align="absmiddle" alt="7 GitHub release asset downloads" title="7 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/spiritual-disciplines:end --><br>
 An Android app for Bible reading, prayer requests, Scripture memory, journaling, and daily practice tracking.</p>
 </td>
 </tr>
@@ -170,7 +170,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=7c4f3b621f5a" width="41" height="16" align="absmiddle" alt="277 GitHub release asset downloads" title="277 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=a0b2efa36d1f" width="41" height="16" align="absmiddle" alt="280 GitHub release asset downloads" title="280 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
 Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
