@@ -14,7 +14,7 @@
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/SBLGNT_Reader_App">GNT Reader for Android</a></strong><!-- repo-stats:jspann21/SBLGNT_Reader_App:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--SBLGNT_Reader_App.svg?v=fcdb8eaef026" width="27" height="16" align="absmiddle" alt="5 GitHub release asset downloads" title="5 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/SBLGNT_Reader_App:end --><br>
+<p><strong><a href="https://github.com/jspann21/SBLGNT_Reader_App">GNT Reader for Android</a></strong><!-- repo-stats:jspann21/SBLGNT_Reader_App:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--SBLGNT_Reader_App.svg?v=1ea860ae2ca5" width="34" height="16" align="absmiddle" alt="17 GitHub release asset downloads" title="17 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/SBLGNT_Reader_App:end --><br>
 Android app for the SBL Greek New Testament, with glosses, grammar, and words bolded based on learned vocabulary.</p>
 </td>
 <td width="50%" valign="top">
@@ -170,7 +170,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=1911f497b1fa" width="41" height="16" align="absmiddle" alt="417 GitHub release asset downloads" title="417 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=56506e57e1bc" width="41" height="16" align="absmiddle" alt="420 GitHub release asset downloads" title="420 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
 Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
