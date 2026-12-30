@@ -88,7 +88,7 @@ Paste writing containing Bible references and get the referenced verse text back
 An Android book wish list that saves shared store links, compares prices, and tracks price changes.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/LuminaLibrary">Lumina Library</a></strong><!-- repo-stats:jspann21/LuminaLibrary:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--LuminaLibrary.svg?v=f69bd7cc0f5f" width="34" height="16" align="absmiddle" alt="42 GitHub release asset downloads" title="42 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/LuminaLibrary:end --><br>
+<p><strong><a href="https://github.com/jspann21/LuminaLibrary">Lumina Library</a></strong><!-- repo-stats:jspann21/LuminaLibrary:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--LuminaLibrary.svg?v=f2b88e42e0fd" width="34" height="16" align="absmiddle" alt="43 GitHub release asset downloads" title="43 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/LuminaLibrary:end --><br>
 Organize and search local PDF and EPUB collections with cover browsing, metadata lookup, and tags.</p>
 </td>
 </tr>
@@ -170,7 +170,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=b94b9ef7056c" width="41" height="16" align="absmiddle" alt="486 GitHub release asset downloads" title="486 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=1240917abff0" width="41" height="16" align="absmiddle" alt="496 GitHub release asset downloads" title="496 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
 Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
