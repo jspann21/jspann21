@@ -88,7 +88,7 @@ Paste writing containing Bible references and get the referenced verse text back
 An Android book wish list that saves shared store links, compares prices, and tracks price changes.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/LuminaLibrary">Lumina Library</a></strong><!-- repo-stats:jspann21/LuminaLibrary:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--LuminaLibrary.svg?v=f2b88e42e0fd" width="34" height="16" align="absmiddle" alt="43 GitHub release asset downloads" title="43 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/LuminaLibrary:end --><br>
+<p><strong><a href="https://github.com/jspann21/LuminaLibrary">Lumina Library</a></strong><!-- repo-stats:jspann21/LuminaLibrary:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--LuminaLibrary.svg?v=88334e12ad63" width="34" height="16" align="absmiddle" alt="44 GitHub release asset downloads" title="44 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/LuminaLibrary:end --><br>
 Organize and search local PDF and EPUB collections with cover browsing, metadata lookup, and tags.</p>
 </td>
 </tr>
@@ -144,11 +144,11 @@ My Rockbox fork focused on reliability, performance, storage compatibility, and 
 
 <tr>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=dd15cf68de5d" width="34" height="16" align="absmiddle" alt="90 GitHub release asset downloads" title="90 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
+<p><strong><a href="https://github.com/jspann21/ChatGPT-Desktop">ChatGPT Desktop</a></strong><!-- repo-stats:jspann21/ChatGPT-Desktop:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--ChatGPT-Desktop.svg?v=9449c6dde65e" width="34" height="16" align="absmiddle" alt="92 GitHub release asset downloads" title="92 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/ChatGPT-Desktop:end --><br>
 A Windows shell for ChatGPT with always-on-top controls, persistent sessions, and download management.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/codex-bar">CodexBar</a></strong><!-- repo-stats:jspann21/codex-bar:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--codex-bar.svg?v=f59b1855c1c4" width="115" height="16" align="absmiddle" alt="1 stars, 2 forks, 114 GitHub release asset downloads" title="1 stars, 2 forks, 114 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/codex-bar:end --><br>
+<p><strong><a href="https://github.com/jspann21/codex-bar">CodexBar</a></strong><!-- repo-stats:jspann21/codex-bar:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--codex-bar.svg?v=6c9db8650019" width="115" height="16" align="absmiddle" alt="1 stars, 2 forks, 115 GitHub release asset downloads" title="1 stars, 2 forks, 115 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/codex-bar:end --><br>
 A compact Windows widget showing remaining weekly Codex capacity and upcoming resets.</p>
 </td>
 </tr>
@@ -170,7 +170,7 @@ Quick access to power, charging, and presence settings on the Lenovo Slim 7 14IL
 Let a child write with their own keyboard and window on the same PC while you keep working.</p>
 </td>
 <td width="50%" valign="top">
-<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=6363085f9b23" width="41" height="16" align="absmiddle" alt="503 GitHub release asset downloads" title="503 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
+<p><strong><a href="https://github.com/jspann21/sidebar-chat">Sidebar Chat for Obsidian</a></strong><!-- repo-stats:jspann21/sidebar-chat:start --> &nbsp; <picture><img src="profile-assets/counts/jspann21--sidebar-chat.svg?v=fe1645c30207" width="41" height="16" align="absmiddle" alt="506 GitHub release asset downloads" title="506 GitHub release asset downloads"></picture><!-- repo-stats:jspann21/sidebar-chat:end --><br>
 Ask ChatGPT about an open note, jump to cited passages, and review edits in Obsidian Desktop.</p>
 </td>
 </tr>
